@@ -3,6 +3,8 @@
 By **Quang Huy Phan** — Frontend Developer (React, TypeScript, Tailwind CSS,
 Node.js), Hue, Vietnam.
 
+**Live preview:** https://phanthequanghuy04-png.github.io/html-email-templates/ (each template opens as its own file — index page links both).
+
 ## What this demo proves (in 10 seconds)
 
 1. **The code follows email rules, not web rules.** Table-based 600 px layout,
@@ -76,9 +78,11 @@ render (`chromium-desktop`, `chromium-mobile`, `chromium-images-blocked`,
 
 > These are local browser renders of the HTML files, **not** Gmail/Outlook
 > screenshots. See [`docs/TEST-REPORT.md`](docs/TEST-REPORT.md) for the honest
-> test status: what was verified, what was not (Gmail, Outlook.com, Outlook
-> desktop, Apple Mail — no live access in the build environment), and what is
-> still needed. Nothing here claims "Litmus-tested".
+> test status. Update 2026-12-05: both templates were **sent to a real Gmail
+> inbox and delivered with all content intact** (see TEST-REPORT §2.1) — but
+> Gmail/Outlook *visual rendering* is still un-screenshot-verified, and
+> Outlook desktop / Apple Mail remain untested. Nothing here claims
+> "Litmus-tested".
 
 ## What I can do for your email
 
@@ -117,5 +121,6 @@ html-email-templates/
   and placeholder photos are from Picsum / Icons8 — replace them with your
   own brand, links and hosted photos before sending.
 - No Litmus/Email on Acid was used (paid tools); testing was done with
-  scripted code checks, live URL checks and local Chromium renders — see the
-  test report for the full, honest account.
+  scripted code checks, live URL checks, local Chromium renders, and a real
+  Gmail send test (both templates delivered to a real inbox, content verified
+  on read-back) — see the test report for the full, honest account.

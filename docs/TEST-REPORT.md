@@ -80,18 +80,28 @@ the remote absolute URLs. These screenshots therefore prove the **layout,
 stacking, live text and dark-mode CSS** of the real templates — they are NOT
 screenshots of Gmail or Outlook.
 
-## 2. What was NOT tested
+## 2. What was NOT tested — and what changed on 2026-12-05
 
-| Client / check | Status | Why |
+| Client / check | Status | Why / evidence |
 |---|---|---|
-| Gmail web (desktop) | ❌ Not tested | No live browser / Gmail access in this build environment |
-| Gmail app (Android / iOS) | ❌ Not tested | No device access in this environment |
-| Outlook.com | ❌ Not tested | No live browser access in this environment |
+| Gmail web (desktop) — delivery + content | ✅ **Tested 2026-12-05 01:56 (+07)** — see §2.1 | Both templates sent from the user's own Gmail to himself via the Gmail API; both arrived in the inbox and were read back with full content intact (headline, SUMMER30 code, prices, links, image URLs). **Visual rendering (how Gmail web actually paints the layout) was NOT screenshot-verified** — that still needs a browser opening Gmail web. |
+| Gmail app (Android / iOS) | ❌ Not tested | No device access in this environment; needs a phone + Gmail app screenshot |
+| Outlook.com | ❌ Not tested | No live browser access in this environment; needs a browser session logged in to Outlook.com |
 | Outlook desktop (Windows, classic) | ❌ Not tested | No Windows machine; the VML button and ghost table — the two Outlook-specific pieces — are verified by code inspection only, not by a real Outlook render |
 | Apple Mail | ❌ Not tested | No Apple device |
 | Yahoo Mail | ❌ Not tested | No live browser access |
 | PutsMail test send | ❌ Could not use | **PutsMail is retired.** `https://putsmail.com` (checked 2026-12-05) now shows "Litmus PutsMail has now been retired". The free no-signup send path in the original plan no longer exists |
 | Litmus / Email on Acid / Parcel inbox previews | ❌ Not used | Paid tools; not purchased (free-only rule). Nothing in this repo claims "Litmus-tested" |
+
+### 2.1 Gmail send test — what was actually done (2026-12-05 01:56 +07)
+
+The PutsMail route is dead, so the test used the next free route that exists:
+the user's own Gmail account, sending each template to himself.
+
+- **Sent:** `01-promo-summer-sale` → subject `[TEST] Willow & Pine — Summer Sale 30% Off (HTML email test 2026-12-05)`, and `02-newsletter-monthly` → subject `[TEST] Monthly Newsletter (HTML email test 2026-12-05)`, both from `phanthequanghuy04@gmail.com` to `phanthequanghuy04@gmail.com` via the Gmail API (raw RFC 822 send of the exact template files, no edits). Both sends returned success and both messages appear in Sent + Inbox.
+- **Delivered + read back:** both messages were re-read from the inbox minutes later. The Markdown body shows the full content intact: promo headline, `SUMMER30` code, struck-through old prices + new prices ($40→$28, $60→$42, $90→$63), all product/shop/unsubscribe links, and all image URLs. Newsletter: hero story, 3 product blocks, Team Updates / Events, footer links — all present.
+- **Raw stored copy checked:** the raw message retrieved from Gmail is 20,564 bytes for the promo; it still contains all 7 `role="presentation"` tables, the VML `v:roundrect` button (×2), `mso-hide` preheader, `color-scheme` rules, `@media` queries and all inline `font-family: Arial` styles. **Caveat:** this is the message as Gmail *stores* it, not proof of how Gmail web *renders* it — Gmail's web UI rewrites HTML at render time, and that rewrite can only be checked by opening the message in Gmail web and screenshotting it.
+- **What this proves:** Gmail accepts, delivers and preserves the templates' content and structure end-to-end (a real inbox test, not a code-only check). **What it does NOT prove:** pixel-level rendering in Gmail web/app, any Outlook rendering, or dark-mode rendering inside Gmail. Those still need a browser/device check (see §4).
 
 ## 3. Issues found during testing — and fixed
 
@@ -110,15 +120,8 @@ No other rendering defects were found in the local renders.
 
 ## 4. Still needed before claiming "tested in Gmail / Outlook"
 
-1. Send both templates to a real inbox (Gmail's "send test email" flow, or
-   any free SMTP) and open them in **Gmail web + Gmail app + Outlook.com**;
-   take screenshots and replace/add them in `/screenshots/` with honest
-   filenames (e.g. `01-promo-gmail-desktop.png`).
-2. If possible, open in **Outlook desktop (Windows)** to verify the VML
-   button and the 600 px ghost table for real — that is the one client where
-   a code-only check is weakest.
-3. Open in **Apple Mail** if an Apple device is available; otherwise keep
-   this report's "Not tested" line.
-4. After those screenshots exist, update this report's §2 table and the
-   README's testing section — and only then write "tested in Gmail and
-   Outlook" in a gig or proposal.
+1. **Screenshot the two test emails in Gmail web** (the messages sent 2026-12-05 01:56 are already sitting in the inbox of `phanthequanghuy04@gmail.com` — subjects start with `[TEST]`): open each in Gmail web on desktop + mobile view, screenshot, and save as `01-promo-gmail-desktop.png` / `02-newsletter-gmail-desktop.png` in `/screenshots/`. Same for the Gmail app if a phone is available. Only then can the report claim "rendered in Gmail".
+2. Send both templates to a real **Outlook.com** inbox and screenshot them there (needs a browser session logged in to Outlook.com).
+3. If possible, open in **Outlook desktop (Windows)** to verify the VML button and the 600 px ghost table for real — that is the one client where a code-only check is weakest.
+4. Open in **Apple Mail** if an Apple device is available; otherwise keep this report's "Not tested" line.
+5. After those screenshots exist, update this report's §2 table and the README's testing section — and only then write "tested in Gmail and Outlook" in a gig or proposal. (What is already true today: "sent to a real Gmail inbox and delivered with content intact" — see §2.1.)
