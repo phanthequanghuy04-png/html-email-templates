@@ -1,0 +1,65 @@
+Willow & Pine — Monthly Product Updates, December 2026
+=======================================================
+
+View in browser: https://example.com/newsletter/december-2026
+
+Hi {{first_name}},
+[NOTE: {{first_name}} is a sample placeholder. Replace it with your
+email platform's merge tag before sending — e.g. *|FNAME|* in
+Mailchimp, {{ first_name }} in Klaviyo.]
+
+MONTHLY PRODUCT UPDATES — DECEMBER
+----------------------------------
+The workshop has been busy: a new kiln firing, three new arrivals,
+and a winter workshop you can join from home. Here is everything
+new this month, in one place.
+
+OUR BIGGEST KILN FIRING YET
+----------------------------
+This month we fired 214 pieces in a single run — mugs, bowls and
+vases in a new speckled glaze we have been testing since spring.
+The first batch sold out in two days; the second batch is in the
+shop now, and every piece is still thrown, glazed and packed by hand.
+
+Read more: https://example.com/journal/biggest-kiln-firing
+
+NEW THIS MONTH
+--------------
+1. Speckled Glaze Mug — $28
+   Our most-requested mug, back in a new sand glaze. Holds 350 ml,
+   dishwasher safe, and just as good for tea as for coffee.
+   Shop the mug: https://example.com/shop/mug
+
+2. Forest Serving Bowl — $46
+   A wide, low bowl for salads and shared meals, glazed in deep
+   forest green. Each one is slightly different — that is the point.
+   Shop the bowl: https://example.com/shop/bowl
+
+3. Natural Linen Runner — $38
+   Stonewashed linen in undyed oatmeal, 40 x 140 cm. Softens with
+   every wash and suits any table, any season.
+   Shop the runner: https://example.com/shop/runner
+
+TEAM UPDATES
+------------
+Mara joined the studio as our new glaze specialist — say hello next
+time you visit. We also added Saturday hours for December.
+Meet the team: https://example.com/about/team
+
+UPCOMING EVENTS
+---------------
+Dec 14, 6 PM — Winter glazing workshop (online, free for
+subscribers). Dec 20 — Holiday market at the studio, 10 AM–4 PM.
+See all events: https://example.com/events
+
+-----------------------------------------------
+Enjoying these updates? Forward this email to a friend.
+Website: https://example.com
+Archive: https://example.com/archive
+Preferences: https://example.com/preferences
+Unsubscribe: https://example.com/unsubscribe
+
+You are receiving this email because you subscribed to
+Willow & Pine updates.
+Willow & Pine · 14 Meadow Lane, Portland, OR 97205
+© 2026 Willow & Pine. All rights reserved.
