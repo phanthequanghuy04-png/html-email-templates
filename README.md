@@ -79,10 +79,11 @@ render (`chromium-desktop`, `chromium-mobile`, `chromium-images-blocked`,
 > These are local browser renders of the HTML files, **not** Gmail/Outlook
 > screenshots. See [`docs/TEST-REPORT.md`](docs/TEST-REPORT.md) for the honest
 > test status. Update 2026-12-05: both templates were **sent to a real Gmail
-> inbox and delivered with all content intact** (see TEST-REPORT §2.1) — but
-> Gmail/Outlook *visual rendering* is still un-screenshot-verified, and
-> Outlook desktop / Apple Mail remain untested. Nothing here claims
-> "Litmus-tested".
+> inbox and delivered with all content intact** (see TEST-REPORT §2.1), and
+> **both render correctly in the Gmail app on Android** — real screenshots
+> from my phone, 2026-12-05 02:06 (see TEST-REPORT §2.2). Gmail web (desktop)
+> *visual rendering* is still un-screenshot-verified, and Outlook desktop /
+> Apple Mail remain untested. Nothing here claims "Litmus-tested".
 
 ## What I can do for your email
 
@@ -121,6 +122,7 @@ html-email-templates/
   and placeholder photos are from Picsum / Icons8 — replace them with your
   own brand, links and hosted photos before sending.
 - No Litmus/Email on Acid was used (paid tools); testing was done with
-  scripted code checks, live URL checks, local Chromium renders, and a real
+  scripted code checks, live URL checks, local Chromium renders, a real
   Gmail send test (both templates delivered to a real inbox, content verified
-  on read-back) — see the test report for the full, honest account.
+  on read-back), and real Gmail app screenshots from my phone — see the test
+  report for the full, honest account.
