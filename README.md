@@ -1,4 +1,4 @@
-# HTML Email Templates — hand-coded, Outlook-safe
+# HTML Email Templates — hand-coded, Outlook-safe techniques
 
 By **Quang Huy Phan** — Frontend Developer (React, TypeScript, Tailwind CSS,
 Node.js), Hue, Vietnam.
@@ -9,7 +9,7 @@ Node.js), Hue, Vietnam.
 
 1. **The code follows email rules, not web rules.** Table-based 600 px layout,
    nested tables, all important CSS inlined, MSO conditionals + 600 px ghost
-   table + VML bulletproof buttons — so the email does not break in Outlook
+   table + VML bulletproof buttons — built with Outlook-safe techniques (Outlook desktop rendering not yet tested — see TEST-REPORT.md)
    (classic Outlook on Windows uses the Word rendering engine: no flex, no
    grid, no `max-width`).
 2. **It renders with images blocked.** Live text, not one big image: headline,
@@ -88,7 +88,7 @@ render (`chromium-desktop`, `chromium-mobile`, `chromium-images-blocked`,
 ## What I can do for your email
 
 - **$15** — one responsive template coded from your Figma/JPG design
-  (table-based, inline CSS, Outlook-safe), 2 days.
+  (table-based, inline CSS, Outlook-safe techniques), 2 days.
 - **$30** — template + Mailchimp/Klaviyo setup (editable regions, merge tags,
   import help), 3 days.
 - **$50** — two templates, or template + matching email signature, 4 days.
